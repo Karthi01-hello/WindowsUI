@@ -1,0 +1,9 @@
+[package]
+name = "windows-ui-taskbar"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight native Windows quick-actions panel"
+
+[[bin]]
+name = "windows-ui-taskbar"
+path = "src/main.rs"
