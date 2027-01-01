@@ -30,6 +30,9 @@ The script builds the app and creates
 and an uninstall entry under Windows **Settings > Apps**. It does not require
 administrator access.
 
+Published installer downloads are available from the repository's
+[Releases](https://github.com/Karthi01-hello/WindowsUI/releases) page.
+
 To build only the portable app:
 
 ```powershell
